@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <h1>✊ Rock Paper Scissors</h1>
+            <p>Challenge the Computer!</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card">
+                <h3>👤 YOU</h3>
+                <span id="user-score">0</span>
+            </div>
+
+            <div class="score-card">
+                <h3>🤖 COMPUTER</h3>
+                <span id="computer-score">0</span>
+            </div>
+        </section>
+
+        <section class="battle-area">
+
+            <div class="player">
+                <h3>Your Choice</h3>
+                <div class="choice-display" id="user-choice">
+                    ❔
+                </div>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="player">
+                <h3>Computer Choice</h3>
+                <div class="choice-display" id="computer-choice">
+                    ❔
+                </div>
+            </div>
+
+        </section>
+
+        <section class="result-area">
+            <h2 id="result">Make Your Move!</h2>
+            <p id="message">Choose your weapon below.</p>
+        </section>
+
+        <section class="choices">
+            <button class="choice-btn" data-choice="rock">
+                <span>✊</span>
+                <p>Rock</p>
+            </button>
+
+            <button class="choice-btn" data-choice="paper">
+                <span>✋</span>
+                <p>Paper</p>
+            </button>
+
+            <button class="choice-btn" data-choice="scissors">
+                <span>✌️</span>
+                <p>Scissors</p>
+            </button>
+        </section>
+
+        <button id="reset-btn">↻ Reset Game</button>
+
+        <footer>
+            <p>Made with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
